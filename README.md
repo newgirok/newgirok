@@ -27,11 +27,14 @@ GitHub는 이력서보다 솔직한 포트폴리오입니다.<br>
 
 ### Recent Projects
 
-1. [youtube-shorts-automation](https://github.com/newgirok/youtube-shorts-automation) (NestJS · Next.js)
+1. [agent-office](https://github.com/newgirok/agent-office) (React · Three.js · Electron)
+   - Claude Code 에이전트(메인·서브에이전트·병렬 세션)의 작업 상태를 3D 사무실로 시각화하는 로컬 관제 앱
+   - Claude Code hook 이벤트 → WebSocket 실시간 중계 · 상태/활동 기반 캐릭터 애니메이션 · 트레이 상주 데스크톱 앱
+2. [youtube-shorts-automation](https://github.com/newgirok/youtube-shorts-automation) (NestJS · Next.js)
    - 토픽 한 줄 입력으로 Shorts 영상 제작·업로드 전 과정을 처리하는 자동화 시스템
    - Gemini 2.5 Flash 스크립트 생성 · AWS SQS 5단계 비동기 파이프라인 구성
    - 배포: [shortsautomation.com](https://shortsautomation.com/)
-2. [lion-survival](https://github.com/newgirok/lion-survival) (Phaser3)
+3. [lion-survival](https://github.com/newgirok/lion-survival) (Phaser3)
    - 웹 브라우저에서 즐기는 2D 로그라이크 서바이벌 게임
    - Physics Group 충돌 최적화 · Scene FSM 상태 관리 · TileSprite 무한 배경 구현
    - 배포: [newgirok.github.io/lion-survival](https://newgirok.github.io/lion-survival/)
